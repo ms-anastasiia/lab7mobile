@@ -1,0 +1,4 @@
+sdk.dir=D\:\\LocalSDK\\Android\\Sdk
+AI_API_KEY=
+AI_BASE_URL=https://foundation-models.api.cloud.ru/v1/
+AI_MODEL=GigaChat/GigaChat-4-708B-A41

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_subjects"
+        android:icon="@drawable/ic_nav_paw"
+        android:title="Главная" />
+    <item
+        android:id="@+id/nav_tasks"
+        android:icon="@drawable/ic_nav_goal"
+        android:title="Задания" />
+    <item
+        android:id="@+id/nav_assistant"
+        android:icon="@drawable/ic_nav_love"
+        android:title="Помощник" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/art_flower"
+        android:title="Настройки" />
+</menu>

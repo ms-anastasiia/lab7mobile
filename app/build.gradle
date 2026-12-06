@@ -1,0 +1,72 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withInputStream { localProperties.load(it) }
+}
+
+def quote = { String value ->
+    '"' + value.replace("\\", "\\\\").replace("\"", "\\\"") + '"'
+}
+def baseUrl = localProperties.getProperty("AI_BASE_URL", "https://foundation-models.api.cloud.ru/v1/")
+if (!baseUrl.endsWith("/")) {
+    baseUrl = baseUrl + "/"
+}
+
+android {
+    namespace 'ru.lab.studyplanner'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'ru.lab.studyplanner'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+
+        buildConfigField "String", "AI_API_KEY", quote(localProperties.getProperty("AI_API_KEY", ""))
+        buildConfigField "String", "AI_BASE_URL", quote(baseUrl)
+        buildConfigField "String", "AI_MODEL", quote(localProperties.getProperty("AI_MODEL", "GigaChat/GigaChat-4-708B-A41"))
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.recyclerview
+    implementation libs.core
+    implementation libs.room.runtime
+    annotationProcessor libs.room.compiler
+    implementation libs.lifecycle.viewmodel
+    implementation libs.lifecycle.livedata
+    implementation libs.retrofit
+    implementation libs.converter.gson
+    implementation libs.okhttp.logging
+    implementation libs.work.runtime
+    testImplementation libs.junit
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <EditText
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_field"
+        android:hint="Название"
+        android:inputType="textCapSentences"
+        android:padding="14dp"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted" />
+
+    <EditText
+        android:id="@+id/teacher"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_field"
+        android:hint="Преподаватель"
+        android:inputType="textCapWords"
+        android:padding="14dp"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted" />
+
+    <Button
+        android:id="@+id/delete"
+        style="@style/Widget.Study.Button.Text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Удалить"
+        android:textColor="@color/muted" />
+</LinearLayout>

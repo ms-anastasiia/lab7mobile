@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#171218</color>
+    <color name="white">#2A2230</color>
+    <color name="ink">#F3E7EF</color>
+    <color name="ink_strong">#FFF6FB</color>
+    <color name="muted">#C3A9BE</color>
+    <color name="purple">#D7A3C0</color>
+    <color name="purple_deep">#F0C6DC</color>
+    <color name="lavender">#3A2A40</color>
+    <color name="pink">#5A394C</color>
+    <color name="lilac">#3E314C</color>
+    <color name="peach">#4E3A30</color>
+    <color name="mint">#2C4638</color>
+    <color name="butter">#4A422C</color>
+    <color name="sky">#2E3E50</color>
+    <color name="rose">#F3B0C2</color>
+    <color name="accent">#8E4564</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="field">#312734</color>
+    <color name="stroke">#4E3E50</color>
+    <color name="card_pink">#5A394C</color>
+    <color name="card_peach">#4E3A30</color>
+    <color name="card_sky">#2E3E50</color>
+    <color name="card_mint">#2C4638</color>
+    <color name="card_lilac">#3E314C</color>
+    <color name="card_butter">#4A422C</color>
+    <color name="card_blush">#5A3342</color>
+    <color name="chip_sand">#4A3E30</color>
+    <color name="chip_mist">#343C4A</color>
+    <color name="chip_foam">#2E4638</color>
+</resources>
